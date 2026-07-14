@@ -1,3 +1,4 @@
+<!-- dc:last-synced: 2026-07-14 -->
 # Predictor
 
 NFL running back prospect scoring app built with React and Vite. Enter physical and production metrics to generate composite scores across body, speed, and production categories.
